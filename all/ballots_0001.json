@@ -1,0 +1,34 @@
+[
+    [
+        "Bob",
+        "Alice",
+        "Carol",
+        "Dave"
+    ],
+    [
+        "Bob",
+        "Dave",
+        "Alice"
+    ],
+    [
+        "Bob",
+        "Dave",
+        "Carol",
+        "Alice"
+    ],
+    [
+        "Bob",
+        "Carol"
+    ],
+    [
+        "Bob",
+        "Dave",
+        "Alice"
+    ],
+    [
+        "Carol",
+        "Alice",
+        "Dave",
+        "Bob"
+    ]
+]
