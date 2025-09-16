@@ -78,6 +78,8 @@ def compute_rcv_winner(ballots, candidates=None):
     chosen_elim = random.choice(best_elims)
     return compute_rcv_winner(ballots, candidates - {chosen_elim})
 
+from rcv_func import *
+
 
 # --- Test Class ---
 class RankedChoiceVotingTester:
@@ -169,7 +171,8 @@ if __name__ == "__main__":
     # for test_id in range(916, num_tests):
     # for test_id in range(1646, num_tests):
     # for test_id in range(2213, num_tests):
-    for test_id in range(0, num_tests):
+    # for test_id in range(5, num_tests):
+    for test_id in range(3, num_tests):
         current_datetime = datetime.now()
         formatted_datetime = current_datetime.strftime("%Y-%m-%d %H:%M:%S")
         print(f"{formatted_datetime} : Running test {test_id + 1}/{num_tests}")
@@ -208,7 +211,7 @@ if __name__ == "__main__":
             # app_winner_text = winner_el.text.strip()
 
             winner_el = tester.driver.find_element(By.TAG_NAME, "winner")
-            app_winner = winner_el.text.strip().split(" ")[0]
+            app_winner = winner_el.text.strip().split(" ")[1]
 
             # if "wins" in app_winner_text:
             #     app_winner = app_winner_text.split(" ")[0]

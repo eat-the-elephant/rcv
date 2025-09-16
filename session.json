@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    "Alice",
+    "Carol",
+    "Bob",
+    "Dave"
+  ],
+  "votes": [
+    [
+      "Alice",
+      "Carol",
+      "Bob",
+      "Dave"
+    ],
+    [
+      "Carol",
+      "Alice",
+      "Dave"
+    ],
+    [
+      "Carol",
+      "Bob"
+    ],
+    [
+      "Bob"
+    ],
+    [
+      "Bob",
+      "Carol",
+      "Dave"
+    ],
+    [
+      "Alice"
+    ]
+  ]
+}
